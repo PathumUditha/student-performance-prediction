@@ -1,0 +1,9 @@
+Experiment,Model,Accuracy,Balanced Accuracy,At Risk Precision,At Risk Recall,At Risk F1,Pass Precision,Pass Recall,Pass F1
+Early Prediction,Dummy Classifier,0.671,0.5,0.0,0.0,0.0,0.671,1.0,0.803
+Early Prediction,Logistic Regression,0.658,0.579,0.474,0.346,0.4,0.717,0.811,0.761
+Early Prediction,Random Forest,0.658,0.549,0.462,0.231,0.308,0.697,0.868,0.773
+Early Prediction,Gradient Boosting,0.582,0.512,0.348,0.308,0.327,0.679,0.717,0.697
+Full Academic Prediction,Dummy Classifier,0.671,0.5,0.0,0.0,0.0,0.671,1.0,0.803
+Full Academic Prediction,Logistic Regression,0.873,0.886,0.75,0.923,0.828,0.957,0.849,0.9
+Full Academic Prediction,Random Forest,0.873,0.886,0.75,0.923,0.828,0.957,0.849,0.9
+Full Academic Prediction,Gradient Boosting,0.899,0.915,0.781,0.962,0.862,0.979,0.868,0.92
